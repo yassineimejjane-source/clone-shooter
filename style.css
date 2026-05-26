@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #1a1a1a;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+#game-container {
+    position: relative;
+}
+
+#score {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+canvas {
+    border: 4px solid #333;
+    background-color: #222;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.7);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #1a1a1a;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+    touch-action: manipulation; /* Évite le zoom automatique au double-clic sur tel */
+}
+
+#game-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#score {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 5px 10px;
+    border-radius: 5px;
+    z-index: 10;
+}
+
+canvas {
+    border: 4px solid #333;
+    background-color: #222;
+    max-width: 95vw; /* S'adapte à la largeur du tel */
+    max-height: 70vh; /* Laisse de la place pour les boutons en bas */
+}
+
+/* Style des contrôles tactiles */
+#controls {
+    display: flex;
+    width: 100%;
+    margin-top: 15px;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+#controls button {
+    flex: 1;
+    height: 70px; /* Gros boutons faciles à choper au pouce */
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #333;
+    color: white;
+    border: 2px solid #555;
+    border-radius: 10px;
+    outline: none;
+    user-select: none; /* Évite de sélectionner le texte du bouton en spammant */
+}
+
+#controls button:active {
+    background-color: #00bcff; /* Devient bleu quand on clique */
+    border-color: white;
+}
+
+#btn-shoot {
+    background-color: #ffcc00 !important;
+    color: black !important;
+    flex: 1.5 !important; /* Le bouton tirer est un peu plus large */
+}
+
+#btn-shoot:active {
+    background-color: #ff9900 !important;
+}
